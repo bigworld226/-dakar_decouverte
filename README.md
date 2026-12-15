@@ -27,13 +27,13 @@ npx tailwindcss -i input.css -o output.css --watch
 
 ## Page d’accueil
 
-La page d’accueil présente le projet, met en avant quelques lieux et donne accès au formulaire de proposition.
+La page d’accueil présente le projet et met en avant quelques lieux. Le lien « Proposer un lieu » est décoratif pour le moment.
 
 ![Capture de la page d’accueil](captures/accueil.png)
 
 ## Liste des lieux
 
-La page des lieux présente six exemples sous forme de cartes, avec des liens vers leurs fiches détaillées.
+La page des lieux présente les lieux disponibles sous forme de cartes.
 
 ![Capture de la liste des lieux](captures/lieux.png)
 
