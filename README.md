@@ -33,7 +33,31 @@ La page d’accueil présente le projet et met en avant quelques lieux. Le lien 
 
 ## Liste des lieux
 
-La page des lieux présente les lieux disponibles sous forme de cartes.
+La page des lieux présente les lieux disponibles sous forme de cartes, avec un lien vers la fiche de chacun.
 
 ![Capture de la liste des lieux](captures/lieux.png)
+
+## Fiche — Grande Mosquée Massalikoul Djinane
+
+![Capture de la fiche de la Grande Mosquée Massalikoul Djinane](captures/lieu-mosquee.png)
+
+## Fiche — Monument de la Renaissance africaine
+
+![Capture de la fiche du Monument de la Renaissance africaine](captures/lieu-renaissance.png)
+
+## Fiche — Lac Rose
+
+![Capture de la fiche du Lac Rose](captures/lieu-lac-rose.png)
+
+## Fiche — Place de l’Indépendance
+
+![Capture de la fiche de la Place de l’Indépendance](captures/lieu-independance.png)
+
+## Fiche — Île de Gorée
+
+![Capture de la fiche de l’île de Gorée](captures/lieu-goree.png)
+
+## Fiche — Village des Arts de Dakar
+
+![Capture de la fiche du Village des Arts de Dakar](captures/lieu-village-arts.png)
 
