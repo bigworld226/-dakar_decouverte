@@ -1,6 +1,12 @@
 @import "tailwindcss" source(none);
 @source "./index.html";
 @source "./lieux.html";
+@source "./mosquee.html";
+@source "./renaissance.html";
+@source "./lac-rose.html";
+@source "./place-independance.html";
+@source "./goree.html";
+@source "./village-arts.html";
 
 @theme {
   --color-sn-green: #008751;
