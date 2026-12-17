@@ -27,7 +27,7 @@ npx tailwindcss -i input.css -o output.css --watch
 
 ## Page d’accueil
 
-La page d’accueil présente le projet et met en avant quelques lieux. Le lien « Proposer un lieu » est décoratif pour le moment.
+La page d’accueil présente le projet et met en avant quelques lieux. Le menu donne accès au formulaire de proposition.
 
 ![Capture de la page d’accueil](captures/accueil.png)
 
@@ -60,4 +60,10 @@ La page des lieux présente les lieux disponibles sous forme de cartes, avec un 
 ## Fiche — Village des Arts de Dakar
 
 ![Capture de la fiche du Village des Arts de Dakar](captures/lieu-village-arts.png)
+
+## Proposition d’un lieu
+
+Le formulaire demande le nom, la catégorie, l’adresse ou la zone, une description, une adresse d’image facultative et les horaires ou une indication à leur sujet.
+
+![Capture du formulaire de proposition d’un lieu](captures/proposer-lieu.png)
 
